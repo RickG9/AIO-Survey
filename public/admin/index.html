@@ -1654,7 +1654,8 @@
     }
 
     function buildSurveyForm(row) {
-      const team = TEAM_MEMBERS.map(m => [m, m]);
+      // Surveys may be self-administered (no team interviewer); EQA stays team-only.
+      const team = [...TEAM_MEMBERS.map(m => [m, m]), ['Self', 'Self (no interviewer)']];
       const attractions = LOCATION_OPTIONS.map(a => [a, a === 'Other' ? 'Other / elsewhere in Rotorua' : a]);
       const localOpts = [['yes', 'Local resident'], ['no', 'Visitor']];
       let html = '<div class="ef-grid">';

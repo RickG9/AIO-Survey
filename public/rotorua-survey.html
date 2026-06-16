@@ -503,10 +503,15 @@
         <p class="card-label">Interviewer <span class="required-star">*</span></p>
         <select class="select-input" name="interviewer" id="interviewer" required>
           <option value="" selected disabled>Who is conducting this survey?</option>
-          <option value="Rick">Rick</option>
-          <option value="Adam">Adam</option>
-          <option value="Callum">Callum</option>
-          <option value="Taylor">Taylor</option>
+          <optgroup label="Sacred Heart College team">
+            <option value="Rick">Rick</option>
+            <option value="Adam">Adam</option>
+            <option value="Callum">Callum</option>
+            <option value="Taylor">Taylor</option>
+          </optgroup>
+          <optgroup label="No interviewer">
+            <option value="Self">I'm filling this out myself</option>
+          </optgroup>
         </select>
       </div>
 

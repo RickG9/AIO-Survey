@@ -118,6 +118,13 @@ const TEAM_MEMBERS = ['Rick', 'Adam', 'Callum', 'Taylor'];
 const parseTeamMember = value =>
   (typeof value === 'string' && TEAM_MEMBERS.includes(value.trim())) ? value.trim() : '';
 
+// Surveys can be self-administered by a member of the public with no team
+// interviewer present. The survey form offers a "Self" option so those responses
+// are tagged rather than stored blank; interviews and EQA stay team-only.
+const SELF_INTERVIEWER = 'Self';
+const parseSurveyInterviewer = value =>
+  (typeof value === 'string' && value.trim() === SELF_INTERVIEWER) ? SELF_INTERVIEWER : parseTeamMember(value);
+
 // ─── AI interview/speech summary (Google Gemini) ─────────────────────────
 const HYPOTHESIS = 'Tourism in Rotorua is (socially and environmentally) sustainable.';
 const SUMMARY_SYSTEM = [
@@ -211,7 +218,7 @@ function buildCsv(rows, columns) {
 // Validate a survey payload (shared by create + edit). Returns { values } or { error }.
 function parseSurveyBody(body) {
   const respondentName = typeof body.respondent_name === 'string' ? body.respondent_name.trim().slice(0, 80) : '';
-  const interviewer = parseTeamMember(body.interviewer);
+  const interviewer = parseSurveyInterviewer(body.interviewer);
   const attraction = typeof body.attraction === 'string' ? body.attraction.trim() : '';
   const isLocal = body.is_local;
 
