@@ -11,6 +11,7 @@ This vault is the shared research brain for our Sacred Heart College geography t
 
 ## Start here
 
+- [[02 Introduction]] — the report's opening: Rotorua, the sites, and why we chose them
 - [[01 Hypothesis & Method]] — what we're testing and how
 - [[Evidence Board]] — every interview point, sorted for/against the hypothesis *(auto-generated)*
 - [[Survey Stats]] · [[EQA Scores]] — the numbers so far *(auto-generated)*

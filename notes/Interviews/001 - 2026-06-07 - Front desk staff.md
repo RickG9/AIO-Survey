@@ -7,7 +7,10 @@ interviewer: "Adam"
 interviewee: "Front desk staff"
 latitude: -38.21
 longitude: 176.36
-tags: ["interview"]
+supports: 3
+contradicts: 3
+neutral: 1
+tags: ["interview", "environmental", "social"]
 ---
 
 # Interview 1 — Front desk staff
@@ -16,7 +19,19 @@ tags: ["interview"]
 
 ## AI summary
 
-*None yet — generate one from the admin dashboard, then re-run the import.*
+The speaker discusses the historical impact of tourism on Rotorua's environment, noting that early tourists damaged natural features like the Pink and White Terraces with graffiti and litter, a behavior that hasn't significantly changed. Historically, Maori people managed and presented their culture as part of the tourism experience. For future sustainability, the speaker suggests improving public transport, particularly in areas outside the town center.
+
+## Key points
+
+- ✅ Tourism provides a reason to preserve the local environment for future generations. #supports #environmental
+- ❌ Early tourists historically damaged the Pink and White Terraces with graffiti and litter. #contradicts #environmental
+- ❌ Maori people tried to prevent tourists from damaging sites and taking souvenirs. #contradicts #environmental
+- ❌ The tendency for tourists to damage sites has not changed much over time. #contradicts #environmental
+- ➖ Rotorua grew as New Zealand's first tourist town due to the eruption and geothermal activity. #neutral #general
+- ✅ Maori people historically ran all tourism, including cultural concerts and arts and crafts. #supports #social
+- ✅ More public transport, especially outside the town, would make Rotorua more sustainable for tourism. #supports #environmental
+
+*Summary by gemini-2.5-flash on 2026-06-12 — check the transcript before quoting in the report.*
 
 ## Transcript
 
