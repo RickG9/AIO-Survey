@@ -1,5 +1,8 @@
 # AIO-Survey
-This is an all-in-one solution for our geography trip that aims to prove a hypnosis: Tourism in Rotorua is (socially / environmentally) sustainable.  
+
+A fieldwork web app and research notebook for a geography investigation into the social and environmental sustainability of tourism in Rotorua, New Zealand.
+
+The Express and SQLite app collects surveys and environmental quality assessments (EQA). It also provides interview audio and transcript management, summary generation, and CSV exports. Use the [deployment guide](DEPLOY.md) for Docker and Node setup. The [`public/`](public) folder contains the web interface, and [`notes/`](notes) holds the linked research vault.
 
 ## Research vault (Obsidian)
 
